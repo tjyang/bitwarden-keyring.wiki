@@ -79,3 +79,8 @@ Coverage HTML written to dir htmlcov
 [me@linux01 tests]$
 
 ```
+
+* debug
+```
+ python3 -mpdb /usr/local/bin/pytest test_bitwarden_keyring.py
+```
